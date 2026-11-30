@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Kirthikha — Endless Love</title>
+  <meta name="description" content="A black obsidian sanctuary of endless love, written only for Kirthikha." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Stardust & Rose-Gold Ember Canvas -->
+  <canvas id="obsidian-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Grain & Vignette Overlays -->
+  <div class="obsidian-vignette" aria-hidden="true"></div>
+
+  <!-- Entrance Seal Overlay -->
+  <div id="entrance-veil" class="entrance-veil" role="dialog" aria-modal="true" aria-labelledby="veil-title">
+    <div class="veil-inner">
+      <div class="wax-seal-btn" id="open-heart-btn" role="button" tabindex="0" aria-label="Open Kirthikha's love letter">
+        <div class="seal-ring"></div>
+        <div class="seal-ring seal-ring--outer"></div>
+        <div class="seal-core">
+          <span class="seal-monogram">K</span>
+          <span class="seal-heart" aria-hidden="true">&#10084;</span>
+        </div>
+      </div>
+      <p class="veil-eyebrow">A PRIVATE SANCTUARY</p>
+      <h2 id="veil-title" class="veil-title">Made Only For <em>Kirthikha</em></h2>
+      <p class="veil-hint">Tap the obsidian seal to enter</p>
+    </div>
+  </div>
+
+  <!-- Floating Navigation -->
+  <header class="top-nav" id="top-nav">
+    <a href="#hero" class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>Kirthikha</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#letter">The Letter</a>
+      <a href="#reasons">Adoration</a>
+      <a href="#constellation">Our Sky</a>
+      <a href="#promises">Vows</a>
+      <a href="#forever">Forever</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="music-toggle" class="icon-pill" type="button" aria-pressed="false" title="Toggle romantic ambient melody">
+        <span class="sound-bars" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span class="pill-label">Melody</span>
+      </button>
+      <button id="customize-open" class="icon-pill icon-pill--subtle" type="button" title="Personalize names and letter">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M12 20h9" />
+          <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
+        </svg>
+        <span class="pill-label">Personalize</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="hero-ambient-orb hero-ambient-orb--rose" aria-hidden="true"></div>
+      <div class="hero-ambient-orb hero-ambient-orb--gold" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-crest" aria-hidden="true">
+          <svg viewBox="0 0 120 48" width="120" height="48" fill="none">
+            <path d="M8 24H44" stroke="url(#goldGrad)" stroke-width="0.9" stroke-linecap="round"/>
+            <path d="M76 24H112" stroke="url(#goldGrad)" stroke-width="0.9" stroke-linecap="round"/>
+            <path d="M60 35C60 35 48 27.5 48 19.5C48 15.8 50.9 13 54.4 13C56.7 13 58.7 14.3 60 16.2C61.3 14.3 63.3 13 65.6 13C69.1 13 72 15.8 72 19.5C72 27.5 60 35 60 35Z" stroke="url(#roseGrad)" stroke-width="1.2" fill="rgba(217,119,127,0.14)"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="0" y1="0" x2="120" y2="0" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#e5b89b" stop-opacity="0"/>
+                <stop offset="0.5" stop-color="#e5b89b"/>
+                <stop offset="1" stop-color="#e5b89b" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="roseGrad" x1="48" y1="13" x2="72" y2="35" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f5d8c8"/>
+                <stop offset="1" stop-color="#d9777f"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <p class="eyebrow">WRITTEN IN OBSIDIAN &amp; STARLIGHT</p>
+        <h1 class="hero-title">
+          <span class="title-small">My Heart Belongs To</span>
+          <span class="title-name" id="display-her-name">Kirthikha</span>
+        </h1>
+        <p class="hero-subtitle" id="display-hero-quote">
+          In a world full of fleeting moments, you are my favorite forever — the quiet peace in my chaos, the warmth in every breath, and the sweetest chapter of my life.
+        </p>
+
+        <div class="hero-cta-row">
+          <button id="love-shower-btn" class="btn-obsidian btn-obsidian--primary" type="button">
+            <span class="btn-glow"></span>
+            <span class="btn-text">Send Her Endless Love</span>
+            <span class="btn-heart" aria-hidden="true">&#10084;</span>
+          </button>
+          <a href="#letter" class="btn-obsidian btn-obsidian--ghost">
+            <span>Read My Heart</span>
+          </a>
+        </div>
+
+        <div class="love-counter-pill" aria-live="polite">
+          <span class="counter-pulse"></span>
+          <span id="love-count-text">Heartbeats sent to Kirthikha: <strong id="love-counter-num">1,000+</strong></span>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll gently</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- LOVE LETTER SECTION -->
+    <section id="letter" class="section-wrap reveal">
+      <div class="section-header">
+        <span class="section-index">I. THE LETTER</span>
+        <h2 class="section-title">Words I Never Want <em>To Leave Unsaid</em></h2>
+      </div>
+
+      <div class="letter-stage">
+        <div class="obsidian-envelope" id="envelope-card">
+          <div class="envelope-top-bar">
+            <span class="env-tag">To: <strong class="her-name-inline">Kirthikha</strong></span>
+            <span class="env-tag">From: <strong id="display-sender-name">Yours Always</strong></span>
+          </div>
+
+          <div class="letter-paper" id="letter-paper">
+            <div class="letter-rose-watermark" aria-hidden="true">
+              <svg viewBox="0 0 100 100" width="90" height="90" fill="none">
+                <circle cx="50" cy="50" r="42" stroke="currentColor" stroke-width="0.6" stroke-dasharray="3 4"/>
+                <path d="M50 72C50 72 28 57.5 28 42.5C28 35.5 33.5 30 40.2 30C44.4 30 48 32.3 50 35.7C52 32.3 55.6 30 59.8 30C66.5 30 72 35.5 72 42.5C72 57.5 50 72 50 72Z" stroke="currentColor" stroke-width="0.9"/>
+              </svg>
+            </div>
+
+            <p class="letter-salutation">My dearest <span class="her-name-inline">Kirthikha</span>,</p>
+            <div id="letter-body-content" class="letter-body">
+              <p>
+                Sometimes I pause in the middle of an ordinary day just to marvel at how lucky I am that you exist in my lifetime. Before you, love was a word people wrote about in songs; with you, it became the air I breathe without even thinking.
+              </p>
+              <p>
+                I love the way your smile softens the heaviest days. I love the way your voice feels like home, even when everything else around me feels loud and uncertain. Every little detail about you — your kindness, your laughter, the gentle magic in your eyes — stays etched in my mind like light carved into black obsidian.
+              </p>
+              <p>
+                If I could choose again across a thousand lifetimes, in every single one I would still look for you first, fall for you harder, and love you with everything I have. Only love, always yours.
+              </p>
+            </div>
+            <div class="letter-signoff">
+              <span>Forever &amp; Only Yours,</span>
+              <span class="signature-script" id="display-signature">With All My Love</span>
+            </div>
+          </div>
+
+          <div class="envelope-footer">
+            <button id="whisper-note-btn" class="text-action-btn" type="button">
+              <span>&#10022; Whisper another sweet note</span>
+            </button>
+            <span class="whisper-output" id="whisper-output" aria-live="polite">You are my favorite thought every morning.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REASONS I ADORE YOU -->
+    <section id="reasons" class="section-wrap reveal">
+      <div class="section-header">
+        <span class="section-index">II. ADORATION</span>
+        <h2 class="section-title">Why My Soul Chooses <em>You</em></h2>
+        <p class="section-desc">Tap any obsidian facet to reveal a piece of my heart, or draw a new love note from the deck.</p>
+      </div>
+
+      <div class="reasons-grid" id="reasons-grid">
+        <!-- Populated dynamically with curated romantic cards -->
+      </div>
+
+      <div class="oracle-box">
+        <div class="oracle-card">
+          <span class="oracle-badge">INFINITE DECK &bull; FOR KIRTHIKHA</span>
+          <p class="oracle-quote" id="oracle-quote">“If love were a constellation, every single star in my night sky would spell your name.”</p>
+          <button id="next-reason-btn" class="btn-obsidian btn-obsidian--outline" type="button">
+            <span>Draw Another Reason I Love You</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CONSTELLATION SKY -->
+    <section id="constellation" class="section-wrap reveal">
+      <div class="section-header">
+        <span class="section-index">III. OUR CONSTELLATION</span>
+        <h2 class="section-title">Stars Drawn In <em>Your Name</em></h2>
+        <p class="section-desc">Click each glowing star in the obsidian sky to illuminate what you mean to me.</p>
+      </div>
+
+      <div class="constellation-frame">
+        <div class="sky-canvas-wrap" id="sky-map" role="region" aria-label="Interactive love constellation">
+          <svg class="constellation-lines" viewBox="0 0 800 420" preserveAspectRatio="none" aria-hidden="true">
+            <polyline id="constellation-path" points="110,270 235,140 390,220 530,115 675,205 565,320 390,220" />
+          </svg>
+          <!-- Star nodes injected by JS -->
+        </div>
+
+        <aside class="star-detail-panel" aria-live="polite">
+          <div class="star-detail-eyebrow" id="star-tag">STAR 01 &bull; YOUR SMILE</div>
+          <h3 class="star-detail-title" id="star-title">The Light That Started Everything</h3>
+          <p class="star-detail-text" id="star-text">
+            One smile from you is enough to turn the darkest evening into pure gold. Every time you smile, my whole world settles into peace.
+          </p>
+          <div class="star-dots-nav" id="star-dots-nav"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PROMISES & VOWS -->
+    <section id="promises" class="section-wrap reveal">
+      <div class="section-header">
+        <span class="section-index">IV. SACRED VOWS</span>
+        <h2 class="section-title">My Promises To <em>Kirthikha</em></h2>
+      </div>
+
+      <div class="vows-list">
+        <article class="vow-card spotlight-card">
+          <span class="vow-num">01</span>
+          <div class="vow-content">
+            <h3>To Listen With All My Heart</h3>
+            <p>Even to the smallest stories of your day, your quiet sighs, and the dreams you haven't spoken out loud yet.</p>
+          </div>
+        </article>
+        <article class="vow-card spotlight-card">
+          <span class="vow-num">02</span>
+          <div class="vow-content">
+            <h3>To Be Your Safest Place</h3>
+            <p>Whenever the world feels heavy or unfair, my arms and my patience will always be yours without hesitation.</p>
+          </div>
+        </article>
+        <article class="vow-card spotlight-card">
+          <span class="vow-num">03</span>
+          <div class="vow-content">
+            <h3>To Never Stop Choosing You</h3>
+            <p>Not only on the bright and easy days, but in every quiet routine, every storm, and every season yet to come.</p>
+          </div>
+        </article>
+        <article class="vow-card spotlight-card">
+          <span class="vow-num">04</span>
+          <div class="vow-content">
+            <h3>To Cherish Your Happiness</h3>
+            <p>To celebrate your wins loudly, protect your peace fiercely, and give you a thousand reasons to laugh every week.</p>
+          </div>
+        </article>
+        <article class="vow-card spotlight-card">
+          <span class="vow-num">05</span>
+          <div class="vow-content">
+            <h3>To Love You Gently &amp; Deeply</h3>
+            <p>With tenderness in my words, loyalty in my actions, and a devotion that only grows richer with time.</p>
+          </div>
+        </article>
+        <article class="vow-card spotlight-card">
+          <span class="vow-num">06</span>
+          <div class="vow-content">
+            <h3>To Build Forever Together</h3>
+            <p>One sunset, one late-night conversation, one heartbeat at a time — always side by side with you, Kirthikha.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FOREVER QUESTION / INTERACTIVE FINALE -->
+    <section id="forever" class="section-wrap reveal">
+      <div class="forever-card spotlight-card">
+        <div class="forever-aura" aria-hidden="true"></div>
+        <span class="section-index">V. ALWAYS &amp; ONLY</span>
+        <h2 class="forever-heading">
+          <span class="her-name-inline">Kirthikha</span>, will you keep my heart<br />
+          <em>today, tomorrow, and always?</em>
+        </h2>
+        <p class="forever-sub" id="forever-sub">
+          Everything I am loves everything you are. Seal this moment with a click.
+        </p>
+
+        <div class="forever-actions" id="forever-actions">
+          <button id="yes-forever-btn" class="btn-obsidian btn-obsidian--primary" type="button">
+            <span class="btn-glow"></span>
+            <span>Yes, Forever &amp; Always &#10084;</span>
+          </button>
+          <button id="shy-no-btn" class="btn-obsidian btn-obsidian--ghost" type="button">
+            <span>Let me think...</span>
+          </button>
+        </div>
+
+        <div id="sealed-certificate" class="sealed-certificate" hidden>
+          <div class="cert-seal">&#10084;</div>
+          <h3>Sealed In Black Obsidian</h3>
+          <p>
+            From this moment onward and through every tomorrow: <strong class="her-name-inline">Kirthikha</strong> is endlessly cherished, deeply adored, and loved beyond measure.
+          </p>
+          <span class="cert-date" id="cert-date"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Crafted in Black Obsidian &amp; Rose Gold — Exclusively for <span class="her-name-inline">Kirthikha</span> &#10084;</p>
+  </footer>
+
+  <!-- Personalize Drawer Modal -->
+  <div id="customize-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3 id="modal-title">Personalize Her Sanctuary</h3>
+        <button id="customize-close" class="modal-close" type="button" aria-label="Close personalization panel">&times;</button>
+      </div>
+      <p class="modal-note">Changes save automatically in this browser so you can tailor the names, signature, or letter anytime.</p>
+      <form id="customize-form" class="modal-form">
+        <label>
+          <span>Her Name</span>
+          <input type="text" id="input-her-name" value="Kirthikha" maxlength="40" required />
+        </label>
+        <label>
+          <span>Your Name / Signature</span>
+          <input type="text" id="input-sender-name" value="With All My Love" maxlength="50" required />
+        </label>
+        <label>
+          <span>Hero Love Quote</span>
+          <textarea id="input-hero-quote" rows="2"></textarea>
+        </label>
+        <label>
+          <span>Custom Letter Paragraphs (separate with blank line)</span>
+          <textarea id="input-letter-body" rows="5"></textarea>
+        </label>
+        <div class="modal-actions">
+          <button type="button" id="reset-defaults-btn" class="btn-obsidian btn-obsidian--ghost">Reset Defaults</button>
+          <button type="submit" class="btn-obsidian btn-obsidian--primary">Save With Love</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="love-toast" class="love-toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
